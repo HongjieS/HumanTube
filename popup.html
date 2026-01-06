@@ -1,0 +1,203 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HumanTube</title>
+  <style>
+    :root {
+      --bg: #050505;
+      --text: #e0e0e0;
+      --muted: #666;
+      --border: #333;
+      --accent: #ff0000;
+      --font-mono: "Courier New", Courier, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      width: 300px;
+      padding: 16px;
+      font: 13px/1.5 var(--font-mono);
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+
+    .header strong {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #fff;
+    }
+
+    .badge {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 3px 8px;
+      border-radius: 3px;
+      background: rgba(255, 0, 0, 0.15);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .row:last-of-type {
+      border-bottom: none;
+    }
+
+    label {
+      user-select: none;
+      color: var(--text);
+      font-size: 12px;
+    }
+
+    /* Custom Toggle Switch */
+    .toggle {
+      position: relative;
+      width: 40px;
+      height: 20px;
+    }
+
+    .toggle input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #222;
+      transition: 0.3s;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 14px;
+      width: 14px;
+      left: 2px;
+      bottom: 2px;
+      background-color: #555;
+      transition: 0.3s;
+      border-radius: 50%;
+    }
+
+    input:checked+.slider {
+      background-color: rgba(255, 0, 0, 0.3);
+      border-color: var(--accent);
+    }
+
+    input:checked+.slider:before {
+      transform: translateX(20px);
+      background-color: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+    }
+
+    .status {
+      margin-top: 12px;
+      padding: 10px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+    }
+
+    .status-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    #statusLine {
+      color: #4cd964;
+      /* Green = active */
+      font-weight: bold;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <strong>HumanTube</strong>
+    <span id="statusText" class="badge">…</span>
+  </div>
+
+  <div class="row">
+    <label for="enabledToggle">Filter Enabled</label>
+    <label class="toggle">
+      <input id="enabledToggle" type="checkbox" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="row">
+    <label for="hideShortsToggle">Hide Shorts</label>
+    <label class="toggle">
+      <input id="hideShortsToggle" type="checkbox" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="row">
+    <label for="hideLivestreamsToggle">Hide Livestreams</label>
+    <label class="toggle">
+      <input id="hideLivestreamsToggle" type="checkbox" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="row">
+    <label for="hidePlaylistsToggle">Hide Playlists/Mixes</label>
+    <label class="toggle">
+      <input id="hidePlaylistsToggle" type="checkbox" />
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="status" id="statusBox">
+    <div class="status-label">Status</div>
+    <div><span id="statusLine">…</span></div>
+    <div class="muted">Cutoff: 2022-11-22</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

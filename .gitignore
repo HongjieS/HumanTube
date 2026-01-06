@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# API keys and secrets (IMPORTANT: never commit these!)
+.env
+.env.local
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Progress files (contain API data)
+fetch_progress.json
+
+# Editor
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/

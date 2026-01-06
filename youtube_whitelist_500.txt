@@ -1,0 +1,399 @@
+Channel Name,Channel Handle,Channel ID,Channel URL,Category
+MrBeast,@MrBeast,UCX6OQ3DkcsbYNE6H8uQQuVA,https://youtube.com/@MrBeast,Entertainment
+Dude Perfect,@DudePerfect,UCRijo3ddMTht_IHyNSNXpNQ,https://youtube.com/@DudePerfect,Entertainment
+Mark Rober,@MarkRober,UCY1kMZp36IQSyNx_9h4mpCg,https://youtube.com/@MarkRober,Science/Engineering
+ESPN,@ESPN,UCiWLfSweyRNmLpgEHekhoAg,https://youtube.com/@ESPN,Sports
+PewDiePie,@PewDiePie,UC-lHJZR3Gqxm24_Vd_AJ5Yw,https://youtube.com/@PewDiePie,Entertainment
+T-Series,@TSeries,UCq-Fj5jknLsUf-MWSy4_brA,https://youtube.com/@TSeries,Music
+Khan Academy,@khanacademy,UC4a-Gbdw7vOaccHmFo40b9g,https://youtube.com/@khanacademy,Education
+SET India,@SETIndia,UCpEhnqL0y41EpW2TvWAHD7Q,https://youtube.com/@SETIndia,Entertainment
+Cocomelon - Nursery Rhymes,@CocomelonNurseryRhymes,UCbCmjCuTUZos6Inko4u57UQ,https://youtube.com/@CocomelonNurseryRhymes,Kids
+WWE,@WWE,UCJ5v_MCY6GNUBTO8-D3XoAg,https://youtube.com/@WWE,Sports
+5-Minute Crafts,@5MinuteCraftsYouTube,UC295-Dw_tDNtZXFeAPAW6Yw,https://youtube.com/@5MinuteCraftsYouTube,DIY
+Zee TV,@ZeeTV,UCppHT7SZKKvar4Oc9J4qqIw,https://youtube.com/@ZeeTV,Entertainment
+Canal KondZilla,@CanalKondZilla,UCYBqIEgJQPsLj-8yozXRHKg,https://youtube.com/@CanalKondZilla,Music
+Like Nastya,@LikeNastya,UCJplp5SjeGSdVdwsfb9Q7lQ,https://youtube.com/@LikeNastya,Kids
+Justin Bieber,@JustinBieber,UCIwFjwMjI0y7PDBVEO9-bkQ,https://youtube.com/@JustinBieber,Music
+Vlad and Niki,@VladandNiki,UCvlE5gTbOvjiolFlEm-c_Ow,https://youtube.com/@VladandNiki,Kids
+Marshmello,@marshmello,UCEdvpU2pFRCVqU6yIPyTpMQ,https://youtube.com/@marshmello,Music
+Eminem,@Eminem,UCfM3zsQsOnfWNUppiycmBuw,https://youtube.com/@Eminem,Music
+Ed Sheeran,@EdSheeran,UC0C-w0YjGpqDXGB8IHb662A,https://youtube.com/@EdSheeran,Music
+Ariana Grande,@ArianaGrande,UC9CoOnJkIBMdeijd9qYoT_g,https://youtube.com/@ArianaGrande,Music
+Blackpink,@BLACKPINK,UCOmHUn--16B90oW2L6FRR3A,https://youtube.com/@BLACKPINK,Music
+Taylor Swift,@TaylorSwift,UCqECaJ8Gagnn7YCbPEzWH6g,https://youtube.com/@TaylorSwift,Music
+Billie Eilish,@BillieEilish,UCiGm_E4ZwYSHV3bcW1pnSeQ,https://youtube.com/@BillieEilish,Music
+The Weeknd,@theweeknd,UC0WP5P-ufpRfjbNrmOWwLBQ,https://youtube.com/@theweeknd,Music
+Shakira,@shakira,UCYLNGLIzMhRTi6ZOLjAPSmw,https://youtube.com/@shakira,Music
+CNN,@CNN,UCupvZG-5ko_eiXAupbDfxWw,https://youtube.com/@CNN,News
+BBC News,@BBCNews,UC16niRr50-MSBwiO3YDb3RA,https://youtube.com/@BBCNews,News
+Fox News,@FoxNews,UCXIJgqnII2ZOINSWNOGFThA,https://youtube.com/@FoxNews,News
+The New York Times,@nytimes,UCqnbDFdCpuN8CMEg0VuEBqA,https://youtube.com/@nytimes,News
+Sky News,@SkyNews,UCoMdktPbSTixAyNGwb-UYkQ,https://youtube.com/@SkyNews,News
+NBC News,@NBCNews,UCeY0bbntWzzVIaj2z3QigXg,https://youtube.com/@NBCNews,News
+ABC News,@ABCNews,UCBi2mrWuNuyYy4gbM6fU18Q,https://youtube.com/@ABCNews,News
+MSNBC,@MSNBC,UCaXkIU1QidjPwiAYu6GcHjg,https://youtube.com/@MSNBC,News
+Al Jazeera English,@AlJazeeraEnglish,UCNye-wNBqNL5ZzHSJj3l8Eg,https://youtube.com/@AlJazeeraEnglish,News
+The Guardian,@guardian,UCIRYBXDze5krPDzAEOxFGVA,https://youtube.com/@guardian,News
+TED,@TED,UCAuUUnT6oDeKwE6v1NGQxug,https://youtube.com/@TED,Education
+Vsauce,@Vsauce,UC6nSFpj9HTCZ5t-N3Rm3-HA,https://youtube.com/@Vsauce,Education
+CrashCourse,@crashcourse,UCX6b17PVsYBQ0ip5gyeme-Q,https://youtube.com/@crashcourse,Education
+Veritasium,@veritasium,UCHnyfMqiRRG1u-2MsSQLbXA,https://youtube.com/@veritasium,Education
+Kurzgesagt,@kurzgesagt,UCsXVk37bltHxD1rDPwtNM8Q,https://youtube.com/@kurzgesagt,Education
+National Geographic,@NatGeo,UCpVm7bg6pXKo1Pr6k5kxG9A,https://youtube.com/@NatGeo,Education
+NASA,@NASA,UCLA_DiR1FfKNvjuUpBHmylQ,https://youtube.com/@NASA,Education
+Numberphile,@numberphile,UCoxcjq-8xIDTYp3uz647V5A,https://youtube.com/@numberphile,Education
+SmarterEveryDay,@SmarterEveryDay,UC6107grRI4m0o2-emgoDnAA,https://youtube.com/@SmarterEveryDay,Education
+MinutePhysics,@minutephysics,UCUHW94eEFW7hkUMVaZz4eDg,https://youtube.com/@minutephysics,Education
+AsapSCIENCE,@AsapSCIENCE,UCC552Sd-3nyi_tk2BudLUzA,https://youtube.com/@AsapSCIENCE,Education
+CGP Grey,@CGPGrey,UC2C_jShtL725hvbm1arSV9w,https://youtube.com/@CGPGrey,Education
+The School of Life,@theschooloflifetv,UC7IcJI8PUf5Z3zKxnZvTBog,https://youtube.com/@theschooloflifetv,Education
+The Infographics Show,@TheInfographicsShow,UCfdNM3NAhaBOXCafH7krzrA,https://youtube.com/@TheInfographicsShow,Education
+TED-Ed,@TEDEd,UCsooa4yRKGN_zEE8iknghZA,https://youtube.com/@TEDEd,Education
+MIT OpenCourseWare,@mitocw,UCEBb1b_L6zDS3xTUrIALZOw,https://youtube.com/@mitocw,Education
+Stanford,@stanford,UC-EnprmCZ3OXyAoG7vjVNCA,https://youtube.com/@stanford,Education
+The Organic Chemistry Tutor,@TheOrganicChemistryTutor,UCEWpbFLzoYGPfuWUMFPSaoA,https://youtube.com/@TheOrganicChemistryTutor,Education
+3Blue1Brown,@3blue1brown,UCYO_jab_esuFRV4b17AJtAw,https://youtube.com/@3blue1brown,Education
+Real Engineering,@RealEngineering,UCR1IuLEqb6UEA_zQ81kwXfg,https://youtube.com/@RealEngineering,Education
+Lex Fridman,@lexfridman,UCSHZKyawb77ixDdsGog4iWA,https://youtube.com/@lexfridman,Education
+PewDiePie,@PewDiePie,UC-lHJZR3Gqxm24_Vd_AJ5Yw,https://youtube.com/@PewDiePie,Gaming
+Markiplier,@Markiplier,UC7_YxT-KID8kRbqZo7MyscQ,https://youtube.com/@Markiplier,Gaming
+Jacksepticeye,@jacksepticeye,UCYzPXprvl5Y-Sf0g4vX-m6g,https://youtube.com/@jacksepticeye,Gaming
+VanossGaming,@VanossGaming,UCKqH_9mk1waLgBiL2vT5b9g,https://youtube.com/@VanossGaming,Gaming
+DanTDM,@DanTDM,UCS5Oz6CHmeoF7vSad0qqXfw,https://youtube.com/@DanTDM,Gaming
+Ninja,@Ninja,UCAW-NpUFkMyCNrvRSSGIvDQ,https://youtube.com/@Ninja,Gaming
+The Game Theorists,@GameTheory,UCo_IB5145EVNcf8hw1Kku7w,https://youtube.com/@GameTheory,Gaming
+Typical Gamer,@TypicalGamer,UCYAkRXDrIFRdS1hh3LmJDUQ,https://youtube.com/@TypicalGamer,Gaming
+Dream,@Dream,UCYzPXprvl5Y-Sf0g4vX-m6g,https://youtube.com/@Dream,Gaming
+LazarBeam,@LazarBeam,UCYzPXprvl5Y-Sf0g4vX-m6g,https://youtube.com/@LazarBeam,Gaming
+SSundee,@SSundee,UCYzPXprvl5Y-Sf0g4vX-m6g,https://youtube.com/@SSundee,Gaming
+PrestonPlayz,@PrestonPlayz,UCYzPXprvl5Y-Sf0g4vX-m6g,https://youtube.com/@PrestonPlayz,Gaming
+Technoblade,@Technoblade,UCFAiFyGs6oDiF1Nf-rRJpZA,https://youtube.com/@Technoblade,Gaming
+MrBeast Gaming,@MrBeastGaming,UCIPPMRA040LQr5QPyJEbmXA,https://youtube.com/@MrBeastGaming,Gaming
+IGN,@IGN,UCKy1dAqELo0zrOtPkf0eTMw,https://youtube.com/@IGN,Gaming
+GameSpot,@GameSpot,UCbu2SsF-Or3Rsn3NxqODImw,https://youtube.com/@GameSpot,Gaming
+Linus Tech Tips,@LinusTechTips,UCXuqSBlHAE6Xw-yeJA0Tunw,https://youtube.com/@LinusTechTips,Tech
+Marques Brownlee,@mkbhd,UCBJycsmduvYEL83R_U4JriQ,https://youtube.com/@mkbhd,Tech
+Unbox Therapy,@UnboxTherapy,UCsTcErHg8oDvUnTzoqsYeNw,https://youtube.com/@UnboxTherapy,Tech
+Austin Evans,@austinev,UCXGgrKt94gR6lmN4aN3mYTg,https://youtube.com/@austinev,Tech
+Dave2D,@Dave2D,UCVYamHliCI9rw1tHR1xbkfw,https://youtube.com/@Dave2D,Tech
+iJustine,@iJustine,UCey_c7U86mJGz1VJWH5CYPA,https://youtube.com/@iJustine,Tech
+MKBHD,@mkbhd,UCBJycsmduvYEL83R_U4JriQ,https://youtube.com/@mkbhd,Tech
+The Verge,@TheVerge,UCddiUEpeqJcYeBxX1IVBKvQ,https://youtube.com/@TheVerge,Tech
+Mrwhosetheboss,@Mrwhosetheboss,UCMiJRAwDNSNzuYeN2uWa0pA,https://youtube.com/@Mrwhosetheboss,Tech
+CNET,@CNET,UCOmcA3f_RrH6b9NmcNa4tdg,https://youtube.com/@CNET,Tech
+TechLinked,@TechLinked,UCeeFfhMcJa1kjtfZAGskOCA,https://youtube.com/@TechLinked,Tech
+JayzTwoCents,@JayzTwoCents,UCkWQ0gDrqOCarmUKmppD7GQ,https://youtube.com/@JayzTwoCents,Tech
+Bitwit,@Bitwit,UCftcLVz-jtPXoH3cWUUDwYw,https://youtube.com/@Bitwit,Tech
+Hardware Canucks,@HardwareCanucks,UCTzLRZUgelatKZ4nyIKcAbg,https://youtube.com/@HardwareCanucks,Tech
+Techquickie,@techquickie,UC0vBXGSyV14uvJ4hECDOl0Q,https://youtube.com/@techquickie,Tech
+Tasty,@buzzfeedtasty,UCJFp8uSYCjXOMnkUyb3CQ3Q,https://youtube.com/@buzzfeedtasty,Food
+Binging with Babish,@bingingwithbabish,UCJHA_jMfCvEnv-3kRjTCQXw,https://youtube.com/@bingingwithbabish,Food
+Gordon Ramsay,@GordonRamsay,UCIEv3lZ_tNXHzL3ox-_uUGQ,https://youtube.com/@GordonRamsay,Food
+Jamie Oliver,@JamieOliver,UCpSgg_ECBj25s9moCDfSTsA,https://youtube.com/@JamieOliver,Food
+Bon Appétit,@bonappetit,UCbpMy0Fg74eXXkvxJrtEn3w,https://youtube.com/@bonappetit,Food
+Joshua Weissman,@JoshuaWeissman,UChBEbMKI1eCcejTtmI32UEw,https://youtube.com/@JoshuaWeissman,Food
+Sam the Cooking Guy,@samthecookingguy,UCRu_M8Quf-84EJ9EDbCiRjg,https://youtube.com/@samthecookingguy,Food
+America's Test Kitchen,@AmericasTestKitchen,UCxAS_aK7sS2x_bqnlJHDSHw,https://youtube.com/@AmericasTestKitchen,Food
+Food Wishes,@foodwishes,UCRIZtPl9nb9RiXc9btSTQNw,https://youtube.com/@foodwishes,Food
+Sorted Food,@SortedFood,UCfyehHM_eo4g5JUyWmms2LA,https://youtube.com/@SortedFood,Food
+Epicurious,@epicurious,UCcjmWJZIY-dMJChl-OViMYA,https://youtube.com/@epicurious,Food
+The Try Guys,@tryguys,UCpi8TJfiA4lKGkaXs__YdBA,https://youtube.com/@tryguys,Entertainment
+Good Mythical Morning,@rhettandlink,UC4PooiX37Pld1T8J5SYT-SQ,https://youtube.com/@rhettandlink,Entertainment
+CollegeHumor,@collegehumor,UCPDXXXJj9nax0fr0Wfc048g,https://youtube.com/@collegehumor,Entertainment
+Vat19,@Vat19,UCp0O3rTaXJxVNxF-0pEM5cA,https://youtube.com/@Vat19,Entertainment
+Cut,@Cut,UCl7mAGnY4jh4Ps8rhhh8XZg,https://youtube.com/@Cut,Entertainment
+Smosh,@smosh,UCY30JRSgfhYXA6i6xX1erWg,https://youtube.com/@smosh,Entertainment
+Vsauce,@Vsauce,UC6nSFpj9HTCZ5t-N3Rm3-HA,https://youtube.com/@Vsauce,Science
+Vsauce2,@Vsauce2,UCqmugCqELzhIMNYnsjScXXw,https://youtube.com/@Vsauce2,Science
+Vsauce3,@Vsauce3,UCwmFOfFuvRPI112vR5DNnrA,https://youtube.com/@Vsauce3,Science
+Simone Giertz,@simonegiertz,UC3KEoMzNz8eYnwBC34RaKCQ,https://youtube.com/@simonegiertz,Science/Engineering
+Steve Mould,@SteveMould,UCEIwxahdLz7bap-VDs9h35A,https://youtube.com/@SteveMould,Science
+Physics Girl,@physicsgirl,UC7DdEm33SyaTDtWYGO2CwdA,https://youtube.com/@physicsgirl,Science
+Numberphile,@numberphile,UCoxcjq-8xIDTYp3uz647V5A,https://youtube.com/@numberphile,Science
+Electroboom,@Electroboom,UCJ0-OtVpF0wOKEqT2Z1HEtA,https://youtube.com/@Electroboom,Science/Engineering
+Tom Scott,@TomScottGo,UCBa659QWEk1AI4Tg--mrJ2A,https://youtube.com/@TomScottGo,Education
+Half as Interesting,@halfasinteresting,UCuCkxoKLYO_EQ2GeFtbM_bw,https://youtube.com/@halfasinteresting,Education
+Wendover Productions,@Wendoverproductions,UC9RM-iSvTu1uPJb8X5yp3EQ,https://youtube.com/@Wendoverproductions,Education
+Oversimplified,@OverSimplified,UCNIuvl7V8zACPpTmmNIqP2A,https://youtube.com/@OverSimplified,Education
+Sam O'Nella Academy,@SamONellaAcademy,UC1DTYW241WD64ah5BFWn4JA,https://youtube.com/@SamONellaAcademy,Education
+Casually Explained,@CasuallyExplained,UCr3cBLTYmIK9kY0F_OdFWFQ,https://youtube.com/@CasuallyExplained,Education
+Primitive Technology,@primitivetechnology9550,UCAL3JXZSzSm8AlZyD3nQdBA,https://youtube.com/@primitivetechnology9550,Education
+How to Cook That,@HowToCookThat,UCsP7Bpw36J666Fct5M8u-ZA,https://youtube.com/@HowToCookThat,Food
+Mythical Kitchen,@mythicalkitchen,UCVXN5SzrQYRJPpFlZjaMvQg,https://youtube.com/@mythicalkitchen,Food
+Matty Matheson,@mattymatheson,UCHJzwLFggXqK7Xvl1h96u8A,https://youtube.com/@mattymatheson,Food
+First We Feast,@FirstWeFeast,UCPD_bxCRGpmmeQcbe2kpPaA,https://youtube.com/@FirstWeFeast,Food
+BuzzFeed,@BuzzFeed,UCpko_-a4wgz2u_DgDgd9fqA,https://youtube.com/@BuzzFeed,Entertainment
+WatchMojo,@WatchMojo,UCaWd5_7JhbQBe4dknZhsHJg,https://youtube.com/@WatchMojo,Entertainment
+Screen Junkies,@ScreenJunkies,UCOpcACMWblDls9Z6GERVi1A,https://youtube.com/@ScreenJunkies,Entertainment
+CinemaSins,@CinemaSins,UCYUQQgogVeQY8cMQamhHJcg,https://youtube.com/@CinemaSins,Entertainment
+Honest Trailers,@ScreenJunkies,UCOpcACMWblDls9Z6GERVi1A,https://youtube.com/@ScreenJunkies,Entertainment
+NFL,@NFL,UCDVYQ4Zhbm3S2dlz7P1GBDg,https://youtube.com/@NFL,Sports
+NBA,@NBA,UCWJ2lWNubArHWmf3FIHbfcQ,https://youtube.com/@NBA,Sports
+MLB,@MLB,UCkwx_lJ7rli-OYk1njYP-gQ,https://youtube.com/@MLB,Sports
+Premier League,@premierleague,UCG5qGWdu8nIRZqJ_GgDwQ-w,https://youtube.com/@premierleague,Sports
+UFC,@ufc,UCvgfXK4nTYKudb0rFR6noLA,https://youtube.com/@ufc,Sports
+Formula 1,@Formula1,UCB0BSO0o7kI2Jz8oo7oTMXw,https://youtube.com/@Formula1,Sports
+LaLiga,@LaLiga,UCYHkvaHXRCJVYS8gxLJBEzg,https://youtube.com/@LaLiga,Sports
+Bleacher Report,@bleacherreport,UCxHPv8bp0ev67d0J3d5p2Rg,https://youtube.com/@bleacherreport,Sports
+The Ringer,@ringer,UC3-aJDOKmYWMKVdlrIfWQKA,https://youtube.com/@ringer,Sports
+B/R Football,@brfootball,UCEbpK-WdyeBa_IZdLxqCxIw,https://youtube.com/@brfootball,Sports
+Bundesliga,@Bundesliga,UCjMemB06m_OKHSXiqTyqPGQ,https://youtube.com/@Bundesliga,Sports
+Cricket Australia,@cricketcomau,UCDXhCkZGPkSFrBZA2S_tVjQ,https://youtube.com/@cricketcomau,Sports
+World Rugby,@WorldRugby,UCRh_IpnJO0T49oMI6cPgV7A,https://youtube.com/@WorldRugby,Sports
+Pat McAfee Show,@PatMcAfeeShow,UCxcTeAKWJca6XyJ37_ZoKIQ,https://youtube.com/@PatMcAfeeShow,Sports
+Barstool Sports,@BarstoolSports,UCyxTYzCxKmr1jg4jLJf_S7Q,https://youtube.com/@BarstoolSports,Sports
+Matt D'Avella,@mattdavella,UCJ24N4O0bP7LGLBDvye7oCA,https://youtube.com/@mattdavella,Lifestyle
+Yes Theory,@YesTheory,UCvK4bOhULCpmLabd2pDMtnA,https://youtube.com/@YesTheory,Lifestyle
+Casey Neistat,@caseyneistat,UCtinbF-Q-fVthA0qrFQTgXQ,https://youtube.com/@caseyneistat,Lifestyle
+Peter McKinnon,@PeterMcKinnon,UC3DkFux8Iv-aYnTRWzwaiBA,https://youtube.com/@PeterMcKinnon,Photography
+Graham Stephan,@GrahamStephan,UCV6KDgJskWaEckne5aPA0aQ,https://youtube.com/@GrahamStephan,Finance
+Andrei Jikh,@AndreiJikh,UCGy7SkBjcIAgTiwkXEtPnYg,https://youtube.com/@AndreiJikh,Finance
+Meet Kevin,@MeetKevin,UCUvvj5lwue7PspotMDEk6-A,https://youtube.com/@MeetKevin,Finance
+Financial Education,@FinancialEducationJeremy,UCnMn36GT_H0X-w5_ckLtlgQ,https://youtube.com/@FinancialEducationJeremy,Finance
+The Financial Diet,@thefinancialdiet,UCSPYNpQ2fHv9HJ-q6MIMaPw,https://youtube.com/@thefinancialdiet,Finance
+Dave Ramsey,@DaveRamsey,UC7eBNeDW1GQf2NJQ6G6gAxw,https://youtube.com/@DaveRamsey,Finance
+CNBC,@CNBC,UCrp_UI8XtuYfpiqluWLD7Lw,https://youtube.com/@CNBC,Finance
+Bloomberg Television,@markets,UCIALMKvObZNtJ6AmdCLP7Lg,https://youtube.com/@markets,Finance
+Wall Street Journal,@WSJ,UCK7tptUDHh-RYDsdxO1-5QQ,https://youtube.com/@WSJ,News
+Ryan Trahan,@RyanTrahan,UCnmGIkw-KdI0W5siakKPKog,https://youtube.com/@RyanTrahan,Entertainment
+Danny Gonzalez,@DannyGonzalez,UCOWv2ivTFaEYS_1vfnKLHjg,https://youtube.com/@DannyGonzalez,Entertainment
+Drew Gooden,@DrewGooden,UCTSRIY3GLFYIpkR2QwyeklA,https://youtube.com/@DrewGooden,Entertainment
+Kurtis Conner,@kurtisconner,UCG1C8Q-_Rp1uDseXlqQcVHA,https://youtube.com/@kurtisconner,Entertainment
+Cody Ko,@codyko,UCfp86n--4JvqKbunwSI2lYQ,https://youtube.com/@codyko,Entertainment
+Noel Miller,@noelmiller,UCfsp-LYRRmGDMi-ItLsrD_w,https://youtube.com/@noelmiller,Entertainment
+penguinz0,@penguinz0,UCq6VFHwMzcMXbuKyG7SQYIg,https://youtube.com/@penguinz0,Entertainment
+Jenna Marbles,@JennaMarbles,UC9gFih9rw0zNCK3ZtoKQQyA,https://youtube.com/@JennaMarbles,Entertainment
+h3h3Productions,@h3h3Productions,UCDWIvJwLJsE4LG1Atne2blQ,https://youtube.com/@h3h3Productions,Entertainment
+Philip DeFranco,@PhilipDeFranco,UClFSU9_bUb4Rc6OYfTt5SPw,https://youtube.com/@PhilipDeFranco,News
+Joe Rogan,@joerogan,UCzQUP1qoWDoEbmsQxvdjxgQ,https://youtube.com/@joerogan,Podcast
+Lex Fridman Podcast,@lexfridman,UCSHZKyawb77ixDdsGog4iWA,https://youtube.com/@lexfridman,Podcast
+The Joe Rogan Experience,@PowerfulJRE,UCzQUP1qoWDoEbmsQxvdjxgQ,https://youtube.com/@PowerfulJRE,Podcast
+H3 Podcast,@H3Podcast,UCLtREJY21xRfCuEKvdki1Kw,https://youtube.com/@H3Podcast,Podcast
+Impaulsive,@impaulsive,UCYyanSRadOh2SqJgdbL7S3g,https://youtube.com/@impaulsive,Podcast
+Logan Paul,@LoganPaul,UCG8rbF3g2AMX70yOd8vqIZg,https://youtube.com/@LoganPaul,Entertainment
+KSI,@KSI,UCG8rbF3g2AMX70yOd8vqIZg,https://youtube.com/@KSI,Entertainment
+Sidemen,@Sidemen,UCDogdKl7t7NHzQ95aEwkdMw,https://youtube.com/@Sidemen,Entertainment
+MoreSidemen,@MoreSidemen,UCJVbUGoa7XO_Fqms_Jg4E7g,https://youtube.com/@MoreSidemen,Entertainment
+SideArms4Reason,@SideArms4Reason,UCc03bCsHPUu-s8LbfBIJNww,https://youtube.com/@SideArms4Reason,Gaming
+ZHC,@ZHCOfficial,UCyg2RBPb1LTrL0WL8w7Cr4w,https://youtube.com/@ZHCOfficial,Art
+Jazza,@JazzaStudios,UCHu2KNu6TtJ0p4hpSW7Yv7Q,https://youtube.com/@JazzaStudios,Art
+Draw with Jazza,@JazzaStudios,UCHu2KNu6TtJ0p4hpSW7Yv7Q,https://youtube.com/@JazzaStudios,Art
+Bobby Duke Arts,@BobbyDukeArts,UCl__sSvMSAOGnezOe1pjwYw,https://youtube.com/@BobbyDukeArts,Art
+The King of Random,@TheKingofRandom,UC1zZE_kJ8rQHgLTVfobLi_g,https://youtube.com/@TheKingofRandom,Science/DIY
+NileRed,@NileRed,UCFhXFikryT4aFcLkLw2LBLA,https://youtube.com/@NileRed,Science
+NileBlue,@NileBlue,UC1D3yD4wlPMico0dss264XA,https://youtube.com/@NileBlue,Science
+The Slow Mo Guys,@theslowmoguys,UCUK0HBIBWgM2c4vsPhkYY4w,https://youtube.com/@theslowmoguys,Science/Entertainment
+Hydraulic Press Channel,@HydraulicPressChannel,UCcMDMoNu66_1Hwi5-MeiQgw,https://youtube.com/@HydraulicPressChannel,Entertainment
+William Osman,@williamosman,UCfMJ2MchTSW2kWaT0kK94Yw,https://youtube.com/@williamosman,Science/Engineering
+Michael Reeves,@MichaelReeves,UCtHaxi4GTYDpJgMSGy7AeSw,https://youtube.com/@MichaelReeves,Tech/Comedy
+Code Bullet,@CodeBullet,UC0e3QhIYukixgh5VVpKHH9Q,https://youtube.com/@CodeBullet,Tech/Programming
+Two Minute Papers,@TwoMinutePapers,UCbfYPyITQ-7l4upoX8nvctg,https://youtube.com/@TwoMinutePapers,AI/Research
+Fireship,@Fireship,UCsBjURrPoezykLs9EqgamOA,https://youtube.com/@Fireship,Programming
+Traversy Media,@TraversyMedia,UC29ju8bIPH5as8OGnQzwJyA,https://youtube.com/@TraversyMedia,Programming
+Web Dev Simplified,@WebDevSimplified,UCFbNIlppjAuEX4znoulh0Cw,https://youtube.com/@WebDevSimplified,Programming
+The Net Ninja,@NetNinja,UCW5YeuERMmlnqo4oq8vwUpg,https://youtube.com/@NetNinja,Programming
+Coding Train,@TheCodingTrain,UCvjgXvBlbQiydffZU7m1_aw,https://youtube.com/@TheCodingTrain,Programming
+freeCodeCamp,@freecodecamp,UC8butISFwT-Wl7EV0hUK0BQ,https://youtube.com/@freecodecamp,Programming
+Computerphile,@Computerphile,UC9-y-6csu5WGm29I7JiwpnA,https://youtube.com/@Computerphile,Computer Science
+Hak5,@hak5,UC3s0BtrBJpwNDaflRSoiieQ,https://youtube.com/@hak5,Tech/Security
+LiveOverflow,@LiveOverflow,UClcE-kVhqyiHCcjYwcpfj9w,https://youtube.com/@LiveOverflow,Security/Programming
+NetworkChuck,@NetworkChuck,UC9x0AN7BWHpCDHSm9NiJFJQ,https://youtube.com/@NetworkChuck,IT/Networking
+David Bombal,@davidbombal,UCP7WmQ_U4GB3K51Od9QvM0w,https://youtube.com/@davidbombal,IT/Networking
+Chris Titus Tech,@ChrisTitusTech,UCg6gPGh8HU2U01vaFCAsvmQ,https://youtube.com/@ChrisTitusTech,Tech
+TechLead,@TechLead,UC4xKdmAXFh4ACyhpiQ_3qBw,https://youtube.com/@TechLead,Programming/Career
+Joma Tech,@JomaOppa,UCV0qA-eDDICsRR9rPcnG7tw,https://youtube.com/@JomaOppa,Tech/Comedy
+Donut Media,@DonutMedia,UCL6JmiMXKoXS6bpP1D3bk8g,https://youtube.com/@DonutMedia,Automotive
+Hoonigan,@TheHoonigans,UCKe3L1TXBUjHFef8i3F7RfQ,https://youtube.com/@TheHoonigans,Automotive
+Doug DeMuro,@DougDeMuro,UCsqjHFMB_JYTaEnf_vmTNqg,https://youtube.com/@DougDeMuro,Automotive
+Throttle House,@ThrottleHouse,UCejIlgHCYPdLZMH7c4OOlPw,https://youtube.com/@ThrottleHouse,Automotive
+Straight Pipes,@TheStraightPipes,UCqZF3PSMy8DPvZWeLnxCj4A,https://youtube.com/@TheStraightPipes,Automotive
+Engineering Explained,@EngineeringExplained,UClqhvGmHcvWL9w3R48t9QXQ,https://youtube.com/@EngineeringExplained,Automotive
+Mighty Car Mods,@mightycarmods,UCgPr9C4s8b3xpKZBxvKw8KQ,https://youtube.com/@mightycarmods,Automotive
+Tavarish,@Tavarish,UCZ-i3mFLZ0gKPGSp-C2oRFA,https://youtube.com/@Tavarish,Automotive
+ChrisFix,@chrisfix,UCes1EvRjcKU4sY_UEavndBw,https://youtube.com/@chrisfix,Automotive
+Adam LZ,@AdamLZ,UCIvMVE5M9HZdB6XzrCZsIRQ,https://youtube.com/@AdamLZ,Automotive
+The Sketchek Podcast,@ThySketchekPodcast,UCPtPLRh24k3RxHkFHbVwBfg,https://youtube.com/@ThySketchekPodcast,Gaming/Podcast
+TheOdd1sOut,@theodd1sout,UCo8bcnLyZH8tBIH9V1mLgqQ,https://youtube.com/@theodd1sout,Animation
+Jaiden Animations,@jaiden,UCGwu0nbY2wSkW8N-cghnLpA,https://youtube.com/@jaiden,Animation
+Domics,@Domics,UCWsL3zmBJCUyO6yH1wNjFvA,https://youtube.com/@Domics,Animation
+Let Me Explain Studios,@LetMeExplainStudios,UCn9SPz0q8N_UvBvD5YCJUMg,https://youtube.com/@LetMeExplainStudios,Animation
+SomeThingElseYT,@SomethingElseYT,UCgjvWi0t8TVx35l6cPEQf6A,https://youtube.com/@SomethingElseYT,Animation
+Brewstew,@BrewStewFilms,UC-JhZ82yBr0J00jN3FP2Jzw,https://youtube.com/@BrewStewFilms,Animation
+TheRussianBadger,@TheRussianBadger,UCBPDwMNQKcPHDQa1JLbLGVQ,https://youtube.com/@TheRussianBadger,Gaming
+SovietWomble,@SovietWomble,UCQD3awTLw9i8Xzh85FKsuJA,https://youtube.com/@SovietWomble,Gaming
+Cr1TiKaL,@penguinz0,UCq6VFHwMzcMXbuKyG7SQYIg,https://youtube.com/@penguinz0,Gaming
+Let's Game It Out,@LetsGameItOut,UCto7D1L-MiRoOziCXK9uT5Q,https://youtube.com/@LetsGameItOut,Gaming
+GrayStillPlays,@GrayStillPlays,UCJyJLfCXBpxVYGOFNRl-qyw,https://youtube.com/@GrayStillPlays,Gaming
+CallMeKevin,@CallMeKevin,UCdoPCztTOW7BJUPk2h5ttXA,https://youtube.com/@CallMeKevin,Gaming
+RTGame,@RTGame,UCRC6cNamj9tYAO6h_RXd5xA,https://youtube.com/@RTGame,Gaming
+Wilbur Soot,@WilburSoot,UC6wW5U4TfbFYU00f3n3KAgw,https://youtube.com/@WilburSoot,Gaming/Music
+TommyInnit,@TommyInnit,UC5p_l5ZeB_wGjO_yDXwiqvw,https://youtube.com/@TommyInnit,Gaming
+Tubbo,@TubboLive,UCZg6c0WpH1QH6xrBRvIxq7Q,https://youtube.com/@TubboLive,Gaming
+Ranboo,@Ranboosaysstuff,UCrClvYW8kp5pEoWiIbCGm6g,https://youtube.com/@Ranboosaysstuff,Gaming
+Philza,@Ph1LzA,UC_ZlA1bu2CSYnr8qCBW46ug,https://youtube.com/@Ph1LzA,Gaming
+CaptainSparklez,@CaptainSparklez,UCuJa8F29H00kelgIUsy4VJg,https://youtube.com/@CaptainSparklez,Gaming
+Hermitcraft,@HermitCraft,UC2-37pUvDYcJdHDhIJnQTUQ,https://youtube.com/@HermitCraft,Gaming
+Grian,@Grian,UCR9Gcq0CMm6YgTzsDxAxjOQ,https://youtube.com/@Grian,Gaming
+Mumbo Jumbo,@MumboJumboOfficial,UChFur_NwVSbUozOcF_F2kMg,https://youtube.com/@MumboJumboOfficial,Gaming
+GoodTimesWithScar,@GoodTimesWithScar,UCmswcCfKm5ijU3BFLS7WZRQ,https://youtube.com/@GoodTimesWithScar,Gaming
+BdoubleO100,@BdoubleO100,UClu2e7S8atp6tG2galK9hgg,https://youtube.com/@BdoubleO100,Gaming
+Etho,@EthosLab,UCFKDEp9si4RmHFWJW1vYsMA,https://youtube.com/@EthosLab,Gaming
+Joe Knows,@JoeKnows,UCh2B2b4Yom9PwKp4FNaDjYQ,https://youtube.com/@JoeKnows,Sports
+Simply Guitar,@SimplyGuitar,UCXS_J9Xnlz9q7mOBLv72b3g,https://youtube.com/@SimplyGuitar,Music Education
+WIRED,@WIRED,UCftwRNsjfRo08xYE31tkiyw,https://youtube.com/@WIRED,Tech/Culture
+Vox,@Vox,UCLXo7UDZvByw2ixzpQCufnA,https://youtube.com/@Vox,News/Education
+Vice,@VICE,UCn8zNIfYAQNdrFRrr8oibKw,https://youtube.com/@VICE,News/Documentary
+Insider,@insider,UCHJuQZuzapBh-CZKCfssLLQ,https://youtube.com/@insider,News
+Business Insider,@businessinsider,UCcyq283he07B7_KUX07mmtA,https://youtube.com/@businessinsider,Business
+Tech Insider,@TechInsider,UCVLZmDKeT-mV4H3ToYXIFYg,https://youtube.com/@TechInsider,Tech
+Vanity Fair,@VanityFair,UC1GtmzD82PwOXJqMFykMZhA,https://youtube.com/@VanityFair,Entertainment/Culture
+GQ,@GQMagazine,UCsrn3f8W0LvJzCuMiycIdaQ,https://youtube.com/@GQMagazine,Fashion/Lifestyle
+Esquire,@Esquire,UCIIa1RRukfqD8mzepJwvQVQ,https://youtube.com/@Esquire,Lifestyle
+Architectural Digest,@ArchitecturalDigest,UCDvIOaU1hdg1MYzJRteycDw,https://youtube.com/@ArchitecturalDigest,Architecture/Design
+Hot Ones,@FirstWeFeast,UCPD_bxCRGpmmeQcbe2kpPaA,https://youtube.com/@FirstWeFeast,Entertainment/Food
+Complex,@Complex,UCE_--pB33k-8ek_5y6DxEhQ,https://youtube.com/@Complex,Culture
+Munchies,@Munchies,UCaLfMkkHhSA_LaCta0BzyhQ,https://youtube.com/@Munchies,Food/Culture
+Great Big Story,@GreatBigStory,UCajXeitgFL-rb5-gXI-aG8Q,https://youtube.com/@GreatBigStory,Documentary
+NOWTHIS,@NowThisNews,UCn4sPeUomNGIr26bElVdDYg,https://youtube.com/@NowThisNews,News
+AJ+,@ajplus,UCV3Nm3T-XAgVhKH9jT0ViRg,https://youtube.com/@ajplus,News
+The Young Turks,@TheYoungTurks,UC1yBKRuGpC1tSM73A0ZjYjQ,https://youtube.com/@TheYoungTurks,News
+Jimmy Kimmel Live,@JimmyKimmelLive,UCa6vGFO9ty8v5KZJXQxdhaw,https://youtube.com/@JimmyKimmelLive,Entertainment
+The Tonight Show Starring Jimmy Fallon,@FallonTonight,UC8-Th83bH_thdKZDJCrn88g,https://youtube.com/@FallonTonight,Entertainment
+The Late Show with Stephen Colbert,@colbertlateshow,UCMtFAi84ehTSYSE9XoHefig,https://youtube.com/@colbertlateshow,Entertainment
+Late Night with Seth Meyers,@LateNightSeth,UCVTyTA7-g9nopHeHbeuvpRA,https://youtube.com/@LateNightSeth,Entertainment
+Conan O'Brien,@teamcoco,UCi7GJNg51C3jgmYTUwqoUXA,https://youtube.com/@teamcoco,Entertainment
+Last Week Tonight with John Oliver,@LastWeekTonight,UC3XTzVzaHQEd30rQbuvCtTQ,https://youtube.com/@LastWeekTonight,News/Comedy
+The Daily Show,@TheDailyShow,UCwWhs_6x42TyRM4Wstoq8HA,https://youtube.com/@TheDailyShow,News/Comedy
+Saturday Night Live,@SaturdayNightLive,UCqFzWxSCi39LnW1JKFR3efg,https://youtube.com/@SaturdayNightLive,Comedy
+Comedy Central,@ComedyCentral,UCUsN5ZwHx2kILm84-jPDeXw,https://youtube.com/@ComedyCentral,Comedy
+Adult Swim,@adultswim,UCDsO-0Yo5zpJk575nKXgMVA,https://youtube.com/@adultswim,Animation/Comedy
+Cartoon Network,@CartoonNetwork,UCcp5zOpDoVkGjPaZ9UrCgpQ,https://youtube.com/@CartoonNetwork,Animation
+Disney,@Disney,UC_5niPa-d35gg88HaS7RrIw,https://youtube.com/@Disney,Entertainment
+Pixar,@Pixar,UCmhJcWiXyQCGqwvI5GUq9jA,https://youtube.com/@Pixar,Animation
+Marvel Entertainment,@Marvel,UCvC4D8onUfXzvjTOM-dBfEA,https://youtube.com/@Marvel,Entertainment
+Star Wars,@StarWars,UCZGYJFUizSax-yElQaFDp5Q,https://youtube.com/@StarWars,Entertainment
+DC,@DCOfficial,UCEMrJTnvQbJEWWfPmXdqijA,https://youtube.com/@DCOfficial,Entertainment
+Warner Bros. Pictures,@WarnerBrosPictures,UCjmJDM5pRKbUlVIzDYYWb6g,https://youtube.com/@WarnerBrosPictures,Entertainment
+Universal Pictures,@UniversalPictures,UCq-hnoJRSGcN0a1aVGK0RUw,https://youtube.com/@UniversalPictures,Entertainment
+Sony Pictures Entertainment,@SonyPictures,UC4WMF3GzV2dTTuUPf9UKu_w,https://youtube.com/@SonyPictures,Entertainment
+Paramount Pictures,@ParamountPics,UCF7WbRs1jNkJiXF6e94oj0Q,https://youtube.com/@ParamountPics,Entertainment
+20th Century Studios,@20thcenturystudios,UCi8e0iOVk1fEOogdfu4YgfA,https://youtube.com/@20thcenturystudios,Entertainment
+Lionsgate,@Lionsgate,UCJPbJBV85bh-bsNZCHXFAwA,https://youtube.com/@Lionsgate,Entertainment
+A24,@A24,UCuPivVjnfNo4mb3Oog_frZg,https://youtube.com/@A24,Entertainment
+Netflix,@Netflix,UCWOA1ZGywLbqmigxE4Qlvuw,https://youtube.com/@Netflix,Entertainment
+Amazon Prime Video,@PrimeVideo,UCc6dXKC-pR0YPYLXszuaiWw,https://youtube.com/@PrimeVideo,Entertainment
+Hulu,@hulu,UCY9q3NKUvG8l1lK8PK41B0g,https://youtube.com/@hulu,Entertainment
+HBO,@hbo,UCQzdMyuz0Lf4zo4uGcEujFw,https://youtube.com/@hbo,Entertainment
+Max,@StreamOnMax,UCVTQuK2CaWaTgSsoNkn5AiQ,https://youtube.com/@StreamOnMax,Entertainment
+Showtime,@Showtime,UCtwMTnWg2v2D7BYEiJJRMMg,https://youtube.com/@Showtime,Entertainment
+Starz,@STARZ,UCVtbSqXFl_-6s2aWfFX7LgA,https://youtube.com/@STARZ,Entertainment
+Apple TV,@AppleTV,UCVhpRutfCBYRAWABZbgL14A,https://youtube.com/@AppleTV,Entertainment
+Disney+,@DisneyPlus,UCS0dIcWyIIR-Vb9u5sXRufQ,https://youtube.com/@DisneyPlus,Entertainment
+Peacock,@PeacockTV,UCyBDUkw5WzR4vbDCEaKiTTw,https://youtube.com/@PeacockTV,Entertainment
+Paramount+,@paramountplus,UCyDBsNkh8bLLOd4jnrU0JlA,https://youtube.com/@paramountplus,Entertainment
+Today,@TODAYshow,UCe0TLA0EsQbE-MjuHXevj2A,https://youtube.com/@TODAYshow,News
+Good Morning America,@GoodMorningAmerica,UCH1oRy1dCGr3GbFYXlF10Pg,https://youtube.com/@GoodMorningAmerica,News
+CBS This Morning,@CBSMornings,UCTjCGpWItckqIvUKwrpGDqQ,https://youtube.com/@CBSMornings,News
+60 Minutes,@60Minutes,UCn65pMsyezMdcxvqwgB8ooA,https://youtube.com/@60Minutes,News
+Dateline NBC,@DatelineNBC,UCS_CZWjmsTlH0_a3obt1UfQ,https://youtube.com/@DatelineNBC,News
+48 Hours,@48hours,UC_qAm3WZeYwlpVDp8gZKwWQ,https://youtube.com/@48hours,News
+Frontline PBS,@frontline,UC3ScyryU9Oy9Wse3a8OAmYQ,https://youtube.com/@frontline,Documentary
+PBS NewsHour,@PBSNewsHour,UC6ZFN9Tx6xh-skXCuRHCDpQ,https://youtube.com/@PBSNewsHour,News
+NPR,@NPR,UCK_c9pSqRUW_pYs5CtMc4gA,https://youtube.com/@NPR,News
+The Economist,@TheEconomist,UC0p5jTq6Xx_DosDFxVXnWaQ,https://youtube.com/@TheEconomist,News
+Financial Times,@FinancialTimes,UCIlJ8X8O0WgIY_H_-qEqLcw,https://youtube.com/@FinancialTimes,News
+Reuters,@Reuters,UChqUTb7kYRX8-EiaN3XFrSQ,https://youtube.com/@Reuters,News
+Associated Press,@AssociatedPress,UCd0RlJlkYHPRoWxR_L9XHJA,https://youtube.com/@AssociatedPress,News
+Smithsonian Channel,@SmithsonianChannel,UCeG6rFQfAPH5mVZ78gyr6NA,https://youtube.com/@SmithsonianChannel,Documentary
+History,@HISTORY,UCyBDUkw5WzR4vbDCEaKiTTw,https://youtube.com/@HISTORY,Documentary
+Discovery,@Discovery,UCJJRKIkF44ylAZiGm3nTOPQ,https://youtube.com/@Discovery,Documentary
+Animal Planet,@AnimalPlanet,UCkQX1tChV7lrewriPhf2g1Q,https://youtube.com/@AnimalPlanet,Documentary
+Science Channel,@ScienceChannel,UC5pBDZzOqsWSxsaziO5R_9Q,https://youtube.com/@ScienceChannel,Science
+SciShow,@SciShow,UCZYTClx2T1of7BRZ86-8fow,https://youtube.com/@SciShow,Science
+SciShow Space,@scishowspace,UCrMePiHCWG4Vwqv3t7W9EFg,https://youtube.com/@scishowspace,Science
+SciShow Psych,@scishowpsych,UCUdettijNYvLAm4AixZv4RA,https://youtube.com/@scishowpsych,Science
+Seeker,@Seeker,UCzWQYUVCpZqtN93H8RR44Qw,https://youtube.com/@Seeker,Science
+It's Okay To Be Smart,@itsokaytobesmart,UCH4BNI0-FOK2dMXoFtViWHw,https://youtube.com/@itsokaytobesmart,Science
+Physics Girl,@physicsgirl,UC7DdEm33SyaTDtWYGO2CwdA,https://youtube.com/@physicsgirl,Science
+Periodic Videos,@periodicvideos,UCtESv1e7ntJaLJYKIO1FoYw,https://youtube.com/@periodicvideos,Science
+Sixty Symbols,@sixtysymbols,UCvBqzzvUBLCs8Y7Axb-jZew,https://youtube.com/@sixtysymbols,Science
+Deep Look,@KQEDDeepLook,UC-3SbfTPJsL8fJAPKiVqBLg,https://youtube.com/@KQEDDeepLook,Science
+PBS Space Time,@pbsspacetime,UC7_gcs09iThXybpVgjHZ_7g,https://youtube.com/@pbsspacetime,Science
+PBS Eons,@eons,UCzR-rom72PHN9Zg7RML9EbA,https://youtube.com/@eons,Science
+Minute Earth,@MinuteEarth,UCeiYXex_fwgYDonaTcSIk6w,https://youtube.com/@MinuteEarth,Science
+Because Science,@BecauseScience,UCvG04Y09q0HExnIjdgaqcDQ,https://youtube.com/@BecauseScience,Science
+Up and Atom,@upandatom,UCSIvk78tK2TiviLQn4fSHaw,https://youtube.com/@upandatom,Science
+Cleo Abram,@CleoAbram,UCDx8yH8c2Z0GGH-JAU5fh6g,https://youtube.com/@CleoAbram,Tech/Science
+Johnny Harris,@johnnyharris,UCmGSJVG3mCRXVOP4yZrU1Dw,https://youtube.com/@johnnyharris,Documentary
+Nas Daily,@NasDaily,UCs8mbJ3rrJQSqGLhHCNh1fw,https://youtube.com/@NasDaily,Documentary
+Drew Binsky,@DrewBinsky,UC0Ize0RLIbGdH5x3wetNwiQ,https://youtube.com/@DrewBinsky,Travel
+Mark Wiens,@MarkWiens,UCyEd6QBSgat5kkC6svyjudA,https://youtube.com/@MarkWiens,Food/Travel
+Best Ever Food Review Show,@BestEverFoodReviewShow,UCcAd5Np7fO8SeejB1FVKcYw,https://youtube.com/@BestEverFoodReviewShow,Food/Travel
+Kara and Nate,@KaraandNate,UCzR-rom72PHN9Zg7RML9EbA,https://youtube.com/@KaraandNate,Travel
+FunForLouis,@FunForLouis,UCpEfP1E54IpG3u49rrjp5hQ,https://youtube.com/@FunForLouis,Travel
+Bald and Bankrupt,@baldandbankrupt,UCxDZs_ltFFvn0FDHT6kmoXA,https://youtube.com/@baldandbankrupt,Travel
+Rick Steves' Europe,@ricksteves,UCtRNVT51pgL2n_xOt5jG-7Q,https://youtube.com/@ricksteves,Travel
+Geography Now,@GeographyNow,UCmmPgObSUPw1HL2lq6H4ffA,https://youtube.com/@GeographyNow,Geography/Education
+Athlean-X,@athleanx,UCe0TLA0EsQbE-MjuHXevj2A,https://youtube.com/@athleanx,Fitness
+Jeff Nippard,@JeffNippard,UC68TLK0mAEzUyHx5x5k-S1Q,https://youtube.com/@JeffNippard,Fitness
+Jeremy Ethier,@JeremyEthier,UCERm5yFZ1SptUEU4wZ2vJvw,https://youtube.com/@JeremyEthier,Fitness
+Chloe Ting,@chloeting,UCCgLoMYIyP0U56dEhEL1wXQ,https://youtube.com/@chloeting,Fitness
+Pamela Reif,@PamelaRf1,UCDfN9A0LNxN4sKT_lMXNJ4g,https://youtube.com/@PamelaRf1,Fitness
+FitnessBlender,@FitnessBlender,UCiP6wD_tYlYLYh3agzbByWQ,https://youtube.com/@FitnessBlender,Fitness
+Yoga with Adriene,@yogawithadriene,UCFKE7WVJfvaHW5q283SxchA,https://youtube.com/@yogawithadriene,Fitness
+Dr. Mike,@DoctorMike,UC0QHWhjbe5fGJEPz3sVb6nw,https://youtube.com/@DoctorMike,Health/Education
+Kurzgesagt – In a Nutshell,@kurzgesagt,UCsXVk37bltHxD1rDPwtNM8Q,https://youtube.com/@kurzgesagt,Science/Education
+The Try Guys,@tryguys,UCpi8TJfiA4lKGkaXs__YdBA,https://youtube.com/@tryguys,Entertainment
+BuzzFeed Video,@BuzzFeedVideo,UCpko_-a4wgz2u_DgDgd9fqA,https://youtube.com/@BuzzFeedVideo,Entertainment
+AsapSCIENCE,@AsapSCIENCE,UCC552Sd-3nyi_tk2BudLUzA,https://youtube.com/@AsapSCIENCE,Science
+Big Think,@bigthink,UCvQECJukTDE2i6aCoMnS-Vg,https://youtube.com/@bigthink,Education
+The School of Life,@theschooloflifetv,UC7IcJI8PUf5Z3zKxnZvTBog,https://youtube.com/@theschooloflifetv,Education
+CGP Grey,@CGPGrey,UC2C_jShtL725hvbm1arSV9w,https://youtube.com/@CGPGrey,Education
+Real Science,@RealScience,UCqnbDFdCpuN8CMEg0VuEBqA,https://youtube.com/@RealScience,Science
+BRIGHT SIDE,@BRIGHTSIDE,UC4rlAVgAK0SGk-yTfe48Qpw,https://youtube.com/@BRIGHTSIDE,Entertainment/Education
+Ridddle,@ridddle,UCgEJ38hDZFcbFq_E6sgg0YA,https://youtube.com/@ridddle,Science
+What If,@WhatIfScienceShow,UCphTF9wHwhCt-BzIq-s4V-g,https://youtube.com/@WhatIfScienceShow,Science
+Life Noggin,@lifenoggin,UCpJS7teJUq72iRdDKPBfY-A,https://youtube.com/@lifenoggin,Science
+Brew,@Brew,UCVYamHliCI9rw1tHR1xbkfw,https://youtube.com/@Brew,Education
+Adam Ragusea,@aragusea,UC9_p50tH3WmMslWRWKnM7dQ,https://youtube.com/@aragusea,Food
+Ethan Chlebowski,@EthanChlebowski,UCDq5v10l4wkV5-ZBIJJFbzQ,https://youtube.com/@EthanChlebowski,Food
+J. Kenji López-Alt,@JKenjiLopezAlt,UCqqJQ_cXSat0KIAVfIfKkVA,https://youtube.com/@JKenjiLopezAlt,Food
+Pro Home Cooks,@ProHomeCooks,UCg2nAKHAMGWOaFj3xyNWGFA,https://youtube.com/@ProHomeCooks,Food
+Helen Rennie,@helenrennie,UC6-ocVTYPZ2z--aLX-3UHvA,https://youtube.com/@helenrennie,Food
+Internet Shaquille,@InternetShaquille,UCU9CgmQ-T7rXt3ZWYIf-7Og,https://youtube.com/@InternetShaquille,Food
+Brian Lagerstrom,@BrianLagerstrom,UCJ_q0bKcFsJ5T6TcUmJ_Tyw,https://youtube.com/@BrianLagerstrom,Food
+Alex,@FrenchGuyCooking,UCPzFLpOblZEaIx2lpym1l1A,https://youtube.com/@FrenchGuyCooking,Food
+Sip and Feast,@sipandfeast,UChW7Xo7F75qjmMBqxZHvtsg,https://youtube.com/@sipandfeast,Food
+About To Eat,@abouttoeat,UCu1G64cR0dPMGP_LqQY9wQg,https://youtube.com/@abouttoeat,Food
+Cowboy Kent Rollins,@CowboyKentRollins,UCQ5yJ2QR3h8F0iLd1ecJ0rQ,https://youtube.com/@CowboyKentRollins,Food
+GQ Sports,@GQSports,UCsrn3f8W0LvJzCuMiycIdaQ,https://youtube.com/@GQSports,Sports
+Overtime,@overtime,UCPnqOX_zK3RJTNZpYT-SdHQ,https://youtube.com/@overtime,Sports
+House of Highlights,@houseofhighlights,UCqQo7ewe87aYAe7ub5UqXMw,https://youtube.com/@houseofhighlights,Sports
+JxmyHighroller,@JxmyHighroller,UCn7gSNJv8wJRSjNJ5NZ8L3Q,https://youtube.com/@JxmyHighroller,Sports
+The Volume,@TheVolumeSports,UC0cUCPTwydhMxs_RQkrQOQw,https://youtube.com/@TheVolumeSports,Sports
+Club Shay Shay,@clubshayshay,UCUUPxnjw5Aj4S-RIdQgL9eA,https://youtube.com/@clubshayshay,Sports/Podcast
+All The Smoke,@allthesmoke,UCHuVh9s6-xDrmfpnbK1wZew,https://youtube.com/@allthesmoke,Sports/Podcast
+New Heights,@newheightshow,UCCMnL0cG9wkwE9QCg7wdR4Q,https://youtube.com/@newheightshow,Sports/Podcast
+I Am Athlete,@iamathletepodcast,UC0I60p3y3uLlU_V0z4MIGqg,https://youtube.com/@iamathletepodcast,Sports/Podcast
+Pardon My Take,@PardonMyTake,UCJL_8o5R9A17_iO_oBOZ5kg,https://youtube.com/@PardonMyTake,Sports/Podcast
+Spittin' Chiclets,@SpittinChicletsPod,UCtbsJK6qlynQ0ZZGjc5YnMA,https://youtube.com/@SpittinChicletsPod,Sports/Podcast
+The Iced Coffee Hour,@TheIcedCoffeeHour,UCOOvAR7cF3SHeqrx86aYNZg,https://youtube.com/@TheIcedCoffeeHour,Podcast
+Trash Taste,@TrashTaste,UCXwfKdKEpEsXsZfptF4bZgg,https://youtube.com/@TrashTaste,Podcast
+Flagrant,@FLAGRANT,UChns1FkV6zXHb-eE4dPVX1A,https://youtube.com/@FLAGRANT,Podcast
+The Danny Jones Podcast,@thedannyjones,UCQo8CQDpNq9nXIV-aH7CaXg,https://youtube.com/@thedannyjones,Podcast
+The Diary Of A CEO,@TheDiaryOfACEO,UCOcU6-VQ-dKS0V06aqW4fxg,https://youtube.com/@TheDiaryOfACEO,Podcast
+Colin and Samir,@ColinandSamir,UCTMwj7sArfDLfEp9rCAF8Mg,https://youtube.com/@ColinandSamir,YouTube/Business
+LegalEagle,@LegalEagle,UCpa-Zb0mVQChBzfrkJr0oew,https://youtube.com/@LegalEagle,Legal/Education
+Real Life Lore,@RealLifeLore,UCP5tjEmvPItGyLhmjdwP7Ww,https://youtube.com/@RealLifeLore,Geography/Education
+Half as Interesting,@halfasinteresting,UCuCkxoKLYO_EQ2GeFtbM_bw,https://youtube.com/@halfasinteresting,Education
+Mustard,@MustardChannel,UC1ZBQ-F-yktYD4m5AzM6pww,https://youtube.com/@MustardChannel,Technology/History
+Neo,@neo_url,UCB_hBs5eomfXqOY3SbNK3Gg,https://youtube.com/@neo_url,Documentary
+Polymatter,@PolyMatter,UCgNg3vwj3xt7QOrcIDaHdFg,https://youtube.com/@PolyMatter,Geopolitics/Education
+Economics Explained,@EconomicsExplained,UCZ4AMrDcNrfy3X6nsU8-rPg,https://youtube.com/@EconomicsExplained,Economics/Education
+ColdFusion,@ColdFusion,UC4QZ_LsYcvcq7qOsOhpAX4A,https://youtube.com/@ColdFusion,Technology/Documentary
+Company Man,@companyman,UCQMyhrt92_8XM0KgZH6VnRg,https://youtube.com/@companyman,Business/Education
+Plain Bagel,@ThePlainBagel,UCFCEuCsyWP0YkP3CZ3Mr01Q,https://youtube.com/@ThePlainBagel,Finance/Education
+Patrick Boyle,@PBoyle,UCASM1qdDAr9T8VKsn6KNwvg,https://youtube.com/@PBoyle,Finance/Economics
+How Money Works,@HowMoneyWorks,UCH0Uvvfh8g3GhqU4RJ4aZ5w,https://youtube.com/@HowMoneyWorks,Finance/Economics
+New Money,@NewMoney,UCIgALeKkBwBzEQ3pEf-yzAw,https://youtube.com/@NewMoney,Finance
+The B1M,@TheB1M,UC6IhPBQnwNnSqzwnY7RmGNg,https://youtube.com/@TheB1M,Construction/Engineering
